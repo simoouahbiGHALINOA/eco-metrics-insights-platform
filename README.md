@@ -1,5 +1,7 @@
-# Sergio Valverde
+# ECO-SYS Metrics Insights Platform
 
-![ Sergio Valverde ](https://github.com/svg153.png?size=200)
+**Domain:** Analytics and data systems
 
-GitHub profile: https://github.com/svg153
+**Project concept:** Support data quality, streaming analytics, metrics, and transparent decision dashboards.
+
+**Status:** Concept repository for the ECO-SYS ecosystem. This repository does not yet claim a production implementation.
